@@ -1,0 +1,147 @@
+.container {
+  padding-top: 180px;
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 40px;
+  font-size: 48px;
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.createBtn,
+.addBtn,
+.deleteBtn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+  font-weight: 500;
+}
+
+.createBtn,
+.addBtn {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.createBtn:hover,
+.addBtn:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.deleteBtn {
+  background: #ff3b3b;
+  color: white;
+}
+
+.deleteBtn:hover {
+  transform: translateY(-3px);
+  background: #ff1f1f;
+}
+
+.form {
+  width: 400px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.input {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.input option {
+  background: #111;
+  color: white;
+}
+
+.emptyText {
+  margin-top: 40px;
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+.table {
+  width: 90%;
+  margin: 40px auto 0;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.03)
+  );
+  backdrop-filter: blur(10px);
+}
+
+.table th,
+.table td {
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table th {
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 18px;
+}
+
+.table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.buttonRow {
+  animation: fadeUp 0.5s ease;
+}
+
+.form {
+  animation: fadeUp 0.7s ease;
+}
+
+.table {
+  animation: fadeUp 0.9s ease;
+}
+
+.emptyText {
+  animation: fadeUp 0.9s ease;
+}

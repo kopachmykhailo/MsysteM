@@ -1,0 +1,264 @@
+.container {
+  padding-top: 180px;
+  text-align: center;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.chartContainer {
+  width: 1120px;
+  max-width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.topCards {
+  margin-top: 50px;
+  width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.topCard {
+  padding: 32px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.03)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  text-align: left;
+  animation: fadeUp 0.7s ease;
+}
+
+.topCard h3 {
+  font-size: 20px;
+  margin-bottom: 18px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.topCard p {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.topCard span {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.balanceValue {
+  color: white;
+}
+
+.expenseValue {
+  color: #ef4444;
+}
+
+.netValue {
+  color: #22c55e;
+}
+
+.forecastPanel {
+  margin-top: 40px;
+  padding: 40px;
+  width: 1120px;
+  max-width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 30px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  animation: fadeUp 0.9s ease;
+}
+
+.forecastHeader {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.forecastHeader h2 {
+  font-size: 32px;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.forecastHeader p {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.forecastContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.forecastStats {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.forecastCard {
+  width: 280px;
+  padding: 26px;
+  border-radius: 24px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.forecastCard span {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+}
+
+.forecastCard h3 {
+  margin-top: 10px;
+  font-size: 38px;
+  color: #22c55e;
+}
+
+.forecastGraph {
+  height: 300px;
+  display: flex;
+  align-items: flex-end;
+  gap: 40px;
+}
+
+.bar {
+  width: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.barFill {
+  width: 100%;
+  border-radius: 18px 18px 0 0;
+  background: linear-gradient(180deg, #22c55e, #15803d);
+  box-shadow: 0 10px 30px rgba(34, 197, 94, 0.35);
+  transition: 0.4s;
+}
+
+.bar span {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+}
+
+.chartContainer {
+  margin-top: 40px;
+  margin-bottom: 80px;
+  padding: 42px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.03)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  text-align: left;
+  animation: fadeUp 1.1s ease;
+}
+
+.chartContainer h2 {
+  font-size: 26px;
+  margin-bottom: 18px;
+  color: #fff;
+}
+
+.chartContainer p {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.chartContainer b {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.chartContainer span {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.chartContainer hr {
+  border: none;
+  height: 1px;
+  margin: 22px 0;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.goalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.goalRight {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-weight: 600;
+}
+
+.goalSaved {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.goalSlash {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.goalTarget {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.container,
+.container * {
+  cursor: default !important;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,101 @@
+.header {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 95%;
+  max-width: 1400px;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  z-index: 1000;
+}
+
+.navAll {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+  color: #4ade80;
+  text-shadow: 0 0 12px rgba(74, 222, 128, 0.5);
+}
+
+.navList {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navItem {
+  color: white;
+  position: relative;
+
+  padding: 6px 10px;
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+/* лінії верх і низ */
+.navItem::before,
+.navItem::after {
+  content: "";
+  position: absolute;
+
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 0%;
+  height: 2px;
+
+  background: linear-gradient(90deg, #4ade80, #22c55e);
+
+  border-radius: 2px;
+
+  transition: width 0.3s ease;
+}
+
+/* верхня лінія */
+.navItem::before {
+  top: 0;
+}
+
+/* нижня лінія */
+.navItem::after {
+  bottom: 0;
+}
+
+.navItem:hover {
+  color: #4ade80;
+  transform: translateY(-2px);
+
+  background: rgba(74, 222, 128, 0.08);
+  box-shadow: 0 0 15px rgba(74, 222, 128, 0.15);
+}
+
+/* анімація ліній */
+.navItem:hover::before,
+.navItem:hover::after {
+  width: 80%;
+}

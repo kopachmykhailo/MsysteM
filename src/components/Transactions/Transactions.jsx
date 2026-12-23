@@ -26,6 +26,7 @@ const Transactions = () => {
   const [type, setType] = useState('Витрата');
   const [category, setCategory] = useState('Їжа');
   const [amount, setAmount] = useState('');
+  const [amountError, setAmountError] = useState('');
   const [date, setDate] = useState(today);
 
   const [filterCategory, setFilterCategory] = useState('');
@@ -36,15 +37,21 @@ const Transactions = () => {
     setType('Витрата');
     setCategory('Їжа');
     setAmount('');
+    setAmountError('');
     setDate(today);
     setEditingId(null);
     setShowForm(false);
   };
 
   const handleSubmit = () => {
-    if (amount === '') return;
-
     const value = Number(amount);
+
+    if (amount === '' || !Number.isFinite(value) || value <= 0) {
+      setAmountError('Введіть коректну суму більше 0');
+      return;
+    }
+
+    setAmountError('');
 
     if (editingId) {
       setTransactions((previous) =>
@@ -69,6 +76,11 @@ const Transactions = () => {
     resetForm();
   };
 
+  const handleAmountChange = (event) => {
+    setAmount(event.target.value);
+    setAmountError('');
+  };
+
   // DELETE
   const handleDelete = (id) => {
     setTransactions((previous) =>
@@ -82,6 +94,7 @@ const Transactions = () => {
     setType(t.type);
     setCategory(t.category);
     setAmount(String(t.amount));
+    setAmountError('');
     setDate(t.date);
     setShowForm(true);
   };
@@ -164,10 +177,18 @@ const Transactions = () => {
           <input
             className={styles.input}
             type="number"
+            min="0.01"
+            step="0.01"
             placeholder="Сума"
             value={amount}
-            onChange={(e) => setAmount(e.target.value)}
+            onChange={handleAmountChange}
           />
+
+          {amountError && (
+            <p className={styles.errorText} role="alert">
+              {amountError}
+            </p>
+          )}
 
           <input
             className={styles.input}

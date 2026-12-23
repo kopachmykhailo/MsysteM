@@ -83,6 +83,13 @@
   color: white;
 }
 
+.errorText {
+  margin: -5px 0 0;
+  color: #ff6b6b;
+  font-size: 14px;
+  text-align: left;
+}
+
 .emptyText {
   margin-top: 40px;
   font-size: 18px;
